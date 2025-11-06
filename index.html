@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplikasi Input Nilai Mahasiswa</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Panggil file JS -->
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="logic.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>📚 Aplikasi Input Nilai Mahasiswa</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Tambah Data Nilai</h2>
+      <form id="nilaiForm">
+        <div class="form-group">
+          <label for="nim">NIM</label>
+          <input type="text" id="nim" placeholder="Masukkan NIM" required />
+        </div>
+
+        <div class="form-group">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" placeholder="Masukkan Nama" required />
+        </div>
+
+        <div class="form-group">
+          <label for="matkul">Mata Kuliah</label>
+          <input type="text" id="matkul" placeholder="Masukkan Mata Kuliah" required />
+        </div>
+
+        <div class="form-group">
+          <label for="nilai">Nilai</label>
+          <input type="number" id="nilai" placeholder="Masukkan Nilai" min="0" max="100" required />
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="btn-primary">💾 Simpan Nilai</button>
+          <button type="button" id="tampilBtn" class="btn-secondary">📋 Tampilkan Data</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <h2>📊 Data Nilai Mahasiswa</h2>
+      <table id="tabelNilai">
+        <thead>
+          <tr>
+            <th>NIM</th>
+            <th>Nama</th>
+            <th>Mata Kuliah</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody id="dataBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Della Natasya — Rekayasa Perangkat Lunak</p>
+  </footer>
+</body>
+</html>
